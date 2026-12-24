@@ -1367,7 +1367,7 @@ dependencies = [
 [[package]]
 name = "ic-plugin-api"
 version = "0.1.0"
-source = "git+https://github.com/ice-commander/plugin-api.git?branch=main#148352897c6f26480f3ef04cfc2266a5360ccaa4"
+source = "git+https://github.com/ice-commander/plugin-api.git?branch=main#53eeb08e31810ac700eb2dbbd12ccc1d8c2091f1"
 
 [[package]]
 name = "icu_collections"
